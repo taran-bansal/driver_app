@@ -72,21 +72,6 @@ A modern Flutter-based mobile application designed for food delivery drivers to 
    flutter run
    ```
 
-### Configuration
-
-1. **Environment Setup**
-   - Copy `.env.example` to `.env` and update with your configuration
-   - Update API endpoints and keys as needed
-
-2. **Android Setup**
-   - Ensure Android SDK is properly configured
-   - Add necessary permissions in `AndroidManifest.xml`
-
-3. **iOS Setup**
-   - Run `pod install` in the `ios` directory
-   - Update bundle identifier and signing in Xcode
-   - Add location usage descriptions in `Info.plist`
-
 ## 🏗️ Project Structure
 
 ```
@@ -133,5 +118,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <div align="center">
-  Made with ❤️ by Taran Bansal
+  Made by Taran Bansal
 </div>
